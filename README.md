@@ -1,7 +1,11 @@
 # Hi there
-#### I’m Vasco, and I hold a degree in Informatics and Computer Engineering (L.EIC) from the University of Porto. I am currently pursuing a Master in Artificial Intelligence (M.IA) at the University of Porto.
 
-I intend to use this profile to showcase the projects/work I’ve done over time.
+I'm **Vasco Melo**, a Master's student in Artificial Intelligence (M.IA) at the **University of Porto** (FEUP/FCUP), where I also earned my B.Sc. in Informatics and Computer Engineering (L.EIC).
+
+Here, I showcase my research and software engineering projects developed over time.
+
+## Featured Project
+* **[EquiAudit](https://github.com/pchmelo/EquiAudit)** — An agentic AI framework for automated dataset quality and algorithmic fairness auditing ([published in *Neurocomputing*](https://doi.org/10.1016/j.neucom.2026.135807)).
 
 ## **M.IA**
 
